@@ -1,0 +1,49 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Node modules (if you add JS helpers)
+node_modules/
+
+# Logs and debugging
+*.log
+*.out
+*.coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE and editor settings
+.idea/
+.vscode/
+
+# GitHub workflow artifacts
+.github/
+
+# Secrets and configuration
+.env.local
+*.secret
+
+# Coverage reports
+htmlcov/
+
+# Misc
+*.zip
+*.tar.gz
